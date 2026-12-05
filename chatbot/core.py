@@ -95,8 +95,6 @@ class Chatbot():
                         
                         user: what can you do?
                         assistant: general
-                        
-
                         """
         }]
         
