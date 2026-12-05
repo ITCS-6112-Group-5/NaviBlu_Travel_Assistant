@@ -13,7 +13,7 @@ license: mit
 
 AI-powered travel chatbot that helps you find flights, hotels, and discover destinations.
 
-Powered by Meta's Llama 3.3 70B model and realtime flight / hotel APIs.
+Powered by OpenAI's GPT OSS 20b model and realtime flight / hotel APIs.
 
 ## Features
 

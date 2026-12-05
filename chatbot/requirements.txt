@@ -1,5 +1,6 @@
 amadeus
-fast_flights
+fast_flights==2.2
+primp==0.15.0
 groq
 python-dotenv
 streamlit

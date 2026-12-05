@@ -16,7 +16,7 @@ class Chatbot():
         self.input_prompt = ""
         self.todays_date = date.today().isoformat()
 
-        self.LLM_model = "llama-3.3-70b-versatile"
+        self.LLM_model = "openai/gpt-oss-20b"
 
         self.amadeus = Client(
             client_id = os.getenv("AMADEUS_API_KEY"),
@@ -206,7 +206,7 @@ class Chatbot():
 
         for flight in outbound.flights:
             if flight.is_best == True:
-                output.append(f"**{flight.name}** - ${flight.price}")
+                output.append(f"**{flight.name}** - {flight.price}")
                 output.append(f"🛫 {flight.departure} → 🛬 {flight.arrival}")
                 output.append(f"⏱️ {flight.duration} | 🔄 {flight.stops} stop(s)")
                 output.append("")
@@ -229,7 +229,7 @@ class Chatbot():
 
                 for flight in inbound.flights:
                     if flight.is_best == True:
-                        output.append(f"**{flight.name}** - ${flight.price}")
+                        output.append(f"**{flight.name}** - {flight.price}")
                         output.append(f"🛫 {flight.departure} → 🛬 {flight.arrival}")
                         output.append(f"⏱️ {flight.duration} | 🔄 {flight.stops} stop(s)")
                         output.append("")

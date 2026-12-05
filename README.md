@@ -4,7 +4,7 @@ AI enabled chatbot to provide flight and hotel options as well as general travel
 
 Available here: https://itcs-6112-group-5.github.io/NaviBlu_Travel_Assistant/
 
-Powered by Meta's Llama 3.3 70B model and realtime flight / hotel APIs.
+Powered by OpenAI's GPT OSS 20b model and realtime flight / hotel APIs.
 
 The Streamlit app is hosted on a Hugging Face Space and embedded in a custom website.
 
@@ -20,7 +20,7 @@ The Streamlit app is hosted on a Hugging Face Space and embedded in a custom web
 **Hotel Search** - 150,000+ hotels across 190 countries  
 **Location Info** - Tourist attractions and activity recommendations  
 **Natural Conversation** - Talk naturally, no complex forms  
-**AI-Powered** - Built on Meta's Llama 3.3 70B model  
+**AI-Powered** - Built on OpenAI's GPT OSS 20b model 
 
 <br>
 
@@ -29,7 +29,7 @@ The Streamlit app is hosted on a Hugging Face Space and embedded in a custom web
 - **Frontend**: HTML, CSS, JavaScript (static website)
 - **Chatbot UI**: Streamlit
 - **Backend Logic**: Python
-- **LLM**: Groq API (Meta Llama 3.3 70B)
+- **LLM**: Groq API (OpenAI's GPT OSS 20b)
 - **Flight Data**: fast_flights API
 - **Hotel Data**: Amadeus API
 
